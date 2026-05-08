@@ -1,0 +1,188 @@
+<div class="container">
+  <!-- Part 1: Intro -->
+  <div id="part1" class="section">
+    <h1 class="elegant-text">May sent you a gift.<br>Do you wanna see what it is?</h1>
+    <button class="btn" onclick="showPart(2)">Yes</button>
+  </div> 
+
+  <!-- Part 2: Heart & Massive Letter -->
+  <div id="part2" class="section" style="display:none;">
+    <div class="heart">🤱💕</div>
+    <h1 class="elegant-text">Happy Mother's Day!</h1>
+    <p class="elegant-subtext">But wait, there's more...</p>
+    <div class="emoji-wrapper">
+      <div class="emoji-btn" onclick="showPart('bouquet')">🎁</div>
+      <p class="instruction">Click the gift</p>
+    </div>
+  </div> 
+
+  <!-- Part 3: Animated Bouquet Reveal -->
+  <div id="part-bouquet" class="section" style="display:none;">
+    <h1 class="elegant-text">For you, Mom</h1>
+    <div class="animation-container">
+      <!-- REPLACE THE SRC BELOW WITH YOUR FAVORITE TULIP GIF LINK -->
+      <img src="https://media1.giphy.com/media/v1.Y2lkPTgyYTE0OTNiN2h2ZHhrbWU4aTk4MzR2cjBzOW9tdnVocGN2bXF0NGsyOWdreDVvayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/nqUEORnZB4NjdZdPPv/200w.webp" alt="Tulip Animation" class="tulip-gif" style="width:100%; max-width:300px;">
+    </div>
+    <button class="btn" onclick="showPart(3)" style="margin-top: 30px;">Look at our memories ➔</button>
+  </div> 
+
+<!-- Part 4: Scrapbook -->
+<div id="part3" class="section" style="display:none;">
+  <h1 class="elegant-text">My favorite moments with you</h1>
+  
+  <div class="scrapbook-grid">
+    <!-- Polaroid 1 -->
+    <div class="photo-card tilt-left">
+      <img src="https://i.postimg.cc/sXxyxmJz/Your-photo-20260508-090211-0000.png">
+      <p class="polaroid-caption">Moment 1 ❤️</p>
+    </div> 
+
+    <!-- Polaroid 2 -->
+    <div class="photo-card tilt-right">
+      <img src="https://i.postimg.cc/sXxyxmJz/Your-photo-20260508-090211-0000.png">
+      <p class="polaroid-caption">Moment 2 ✨</p>
+    </div> 
+
+    <!-- Polaroid 3 -->
+    <div class="photo-card tilt-left">
+      <img src="https://i.postimg.cc/sXxyxmJz/Your-photo-20260508-090211-0000.png">
+      <p class="polaroid-caption">Moment 3 📸</p>
+    </div>
+      
+    <!-- Polaroid 4 -->
+    <div class="photo-card tilt-right">
+      <img src="https://i.postimg.cc/sXxyxmJz/Your-photo-20260508-090211-0000.png">
+      <p class="polaroid-caption">Moment 4 🌸</p>
+    </div> 
+
+    <!-- Polaroid 5 -->
+    <div class="photo-card tilt-left">
+      <img src="https://i.postimg.cc/sXxyxmJz/Your-photo-20260508-090211-0000.png">
+      <p class="polaroid-caption">Moment 5 🥰</p>
+    </div> 
+
+    <!-- Polaroid 6 -->
+    <div class="photo-card tilt-right">
+      <img src="https://i.postimg.cc/sXxyxmJz/Your-photo-20260508-090211-0000.png">
+      <p class="polaroid-caption">Moment 6 💖</p>
+    </div>
+  </div> 
+
+  <!-- Main caption in the elegant font -->
+  <p class="scrapbook-caption">"These memories have a special place in my heart."</p>
+  
+  <button class="btn" onclick="showPart(4)">Read my letter ➔</button>
+</div>
+
+
+  </div> 
+
+  <!-- Part 5: Final Letter -->
+  <div id="part4" class="section" style="display:none;">
+    <div class="letter-paper">
+      <h2 class="letter-title">Dear Mom,</h2>
+      <p class="letter-content">
+        I don’t think I say this enough, but thank you for everything you do, even the things no one notices. Thank you for the early mornings, the late nights, the quiet sacrifices, and the love you give so naturally that sometimes people forget how much strength it takes. 
+
+You’ve been my comfort on difficult days and my biggest supporter during the good ones. No matter how stressful life gets, knowing you’re there somehow makes things feel lighter. Your patience, kindness, and love shaped so much of who I am today. 
+
+I know being a mother isn’t easy. There are days filled with exhaustion, worry, and responsibilities that never seem to end. Yet somehow, you still manage to care for everyone with so much warmth. That kind of love is rare, and I hope you know how deeply appreciated you are. 
+
+Thank you for every lesson, every hug, every encouraging word, and every moment you stayed strong for the people you love. Some of my favorite memories exist because of you. 
+
+Today is about celebrating you — not just as a mother, but as a person with the biggest heart and the strongest soul. You deserve all the happiness, love, and peace this world can offer. 
+
+No matter how old I get, I will always be grateful to call you my mom. 
+
+Happy Mother’s Day. I love you always.
+        <br><br>
+        I hope this small digital gift brings a smile to your face today. I love you more than words can say.
+      </p>
+      <p class="letter-signature">Love always,<br>May</p>
+    </div>
+  </div>
+</div>
+
+
+@import url('https://googleapis.com'); 
+
+:root { --bg-color: #fcfaf2; --accent-pink: #f8d7da; --text-color: #5a5a5a; } 
+
+body { background-color: var(--bg-color); font-family: 'Lato', sans-serif; margin: 0; display: flex; justify-content: center; align-items: center; min-height: 100vh; color: var(--text-color); }
+.section { text-align: center; max-width: 800px; padding: 40px; animation: fadeIn 1s ease; }
+.elegant-text { font-family: 'Playfair Display', serif; font-size: 2.2rem; font-style: italic; color: #6d6875; } 
+
+.btn { background: white; border: 2px solid var(--accent-pink); padding: 14px 35px; color: #6d6875; text-transform: uppercase; cursor: pointer; border-radius: 30px; margin-top: 20px; transition: 0.3s; }
+.btn:hover { background: var(--accent-pink); transform: translateY(-3px); } 
+
+/* Animation Styling */
+.animation-container { position: relative; display: inline-block; padding: 20px; background: white; border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+.tulip-gif { width: 100%; max-width: 400px; border-radius: 5px; } 
+
+.heart { font-size: 50px; animation: pulse 2s infinite; }
+.emoji-btn { font-size: 90px; cursor: pointer; line-height: 1; } 
+
+/* This makes the grid for the 6 photos */
+.scrapbook-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 2 photos per row */
+  gap: 15px;
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 10px;
+} 
+
+/* This creates the physical Polaroid frame */
+.photo-card {
+  background: white;
+  padding: 10px 10px 30px 10px; /* The thick bottom for the "handle" */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  border: 1px solid #eee;
+  border-radius: 2px;
+} 
+
+/* This forces the photo to be a square */
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1; 
+  object-fit: cover;
+  display: block;
+} 
+
+/* Normal readable font for the Polaroid text */
+.polaroid-caption {
+  font-family: Arial, sans-serif; 
+  font-size: 12px;
+  color: #444;
+  margin: 10px 0 0 0;
+  text-align: center;
+} 
+
+/* Your special font for the bottom message */
+.scrapbook-caption {
+  font-family: 'Dancing Script', cursive; 
+  font-size: 1.5em;
+  margin-top: 25px;
+  color: #5a3e3e;
+} 
+
+/* Tilting effect */
+.tilt-left { transform: rotate(-2deg); }
+.tilt-right { transform: rotate(2deg); } 
+
+.letter-paper { background: white; padding: 40px; text-align: left; box-shadow: 10px 10px 0px #f8d7da; line-height: 1.8; }
+.letter-signature { font-family: 'Dancing Script', cursive; font-size: 1.5rem; color: #b5838d; } 
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-20px); } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+
+
+
+function showPart(partNumber) {
+  document.querySelectorAll('.section').forEach(sec => sec.style.display = 'none');
+  const targetId = (partNumber === 'bouquet') ? 'part-bouquet' : 'part' + partNumber;
+  const target = document.getElementById(targetId);
+  if (target) target.style.display = 'block';
+  window.scrollTo(0, 0);
+}
